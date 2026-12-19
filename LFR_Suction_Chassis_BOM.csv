@@ -1,0 +1,26 @@
+Item,Part,Qty,Type,Material / process,Mass (each),File,Notes / source
+1,01 Main Chassis Beam (wide front deck + arm lugs),1,Printed,"PLA+ black, 3 mm, flat on bed",16.3 g,STL/01_Main_Chassis_Beam.stl,Front lugs to ±49.9 mm carry the straight arms; deck pilots for PCB holders
+2,"03 Centrifugal Impeller, 7 swept vanes, Ø30×9",1,Printed,"PETG/PLA+, 0.1 mm layers, 100 %",1.9 g,STL/03_Centrifugal_Impeller_7-vane.stl,Matches TechGeeks 'impeller 1mm dia.stl' [B]; bore Ø1.2
+3,04 Impeller Skirt Mount (suction plate),1,Printed,"PETG black, plate down",3.3 g,STL/04_Impeller_Skirt_Mount_suction_chamber_plate.stl,Matches TechGeeks 'impeller skirt mount.stl' [B]
+4,"05 Suction Motor Stand, 3-leg split collar",1,Printed,"PETG, collar up, no supports",2.2 g,STL/05_Suction_Motor_Stand_8520-8523.stl,Matches TechGeeks '8520 stand.stl' [B]; fits 8520/8523
+5,06/07 N20 Motor Mount (L/R identical),2,Printed,"PLA+, flanges down",1.3 g,STL/06-07_N20_Motor_Mount_L-R_identical_x2.stl,Matches TechGeeks 'n20 mount.stl' [B]
+6,08/09 Drive Wheel Ø30×20,2,Printed,"PLA+, outer face down",4.0 g,STL/08-09_Drive_Wheel_L-R_identical_x2.stl,D-bore Ø3.1/2.6
+7,"10 Tyre Ø26/Ø30×18, dimpled",2,Printed/cast,TPU 95A,3.5 g,STL/10_Rubber_Tyre_x2.stl,
+8,11 Suction Skirt Film 76×77.75 octagon,1,Cut,0.3 mm clear PET,2.2 g,STL/11_Suction_Skirt_Film_clear_PET.stl,Tape to skirt mount
+9,"17 Sensor Arm, straight 7×3×128.5 (L, R)",2,Printed,"PLA+, flat",3.2 g,STL/17_Sensor_Mounting_Arm_x2_Clamps__Sensor_Arm_L.stl / _R.stl,Parallel at x = ±43.875 (ARC8 hole spacing 87.75 [A]); 9 holes @10 mm + root slot; glide skid under tip
+10,"17 Arm Clamp Plate (L, R)",2,Printed,"PLA+, flat",0.5 g,STL/17_Sensor_Mounting_Arm_x2_Clamps__Arm_Clamp_Plate_L.stl / _R.stl,Clamps arm root to beam lug
+11,"16 PCB Holder Paddle with 2 × Ø7×20 mm pillars (L, R)",2,Printed,"PLA+, paddle face down, pillars up",3.6 g,STL/16_PCB_Holder_Paddles_L-R__PCB_Holder_Paddle_L.stl / _R.stl,Flat top; Ø2.5 M3 pilots at 52×42 PCB hole pattern [A]
+12,20 USC Mounting Bracket,1,Printed (option),PLA+,1.0 g,STL/20_USC_Mounting_Bracket.stl,
+13,M2×5 low-head self-tapping,4,Fastener,Steel,,,N20 clamps → beam
+14,M2×10 pan head,3,Fastener,Steel,,,From below: skirt mount + beam → stand legs
+15,M2×8 pan head,4,Fastener,Steel,,,Arm clamp plates + arms → beam lugs
+16,M2×4 pan head,2,Fastener,Steel,,,USC bracket → beam
+17,M2×8 pan head,1,Fastener,Steel,,,Stand collar pinch screw
+18,"N20 micro-metal gearmotor 1000–1500 rpm, Ø3 D-shaft",2,Purchased,,~9 g,,[A] recommended
+19,8523 coreless motor Ø8.5×23 (or 8520),1,Purchased,,~6 g,,[A]
+20,USC unidirectional speed controller,1,Purchased,,,,"[A] 3–5 V logic, ~5 A, 30 kHz+"
+21,TechGeeks ARC8 8-channel IR sensor array 96.05×18.24,1,Purchased,,3 g,,[A] ARC8 manual
+
+,Printed parts ≈ 49.8 g; tyres 7.0 g; skirt film 2.2 g (CAD volume × density)
+,"Not in the model (deleted 2026-12-19): skirt flaps, controller PCB, ARC8/paddle/PCB screws, spacers and standoffs, reference ground"
+,"Source tags: [A] official TechGeeks spec/manual, [B] measured from TechGeeks CAD, [C] estimated, [D] assumption"
